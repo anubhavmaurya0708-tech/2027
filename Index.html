@@ -1,191 +1,278 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>New Year 2027 Wishes</title><meta name="description" content="Create a New Year 2027 wish and share it with a link.">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LOVE FEEL — A Journey of Two Hearts</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>❤️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--a:#8B5CF6;--b:#F472B6;--tint:#FAFAFC;--ink:#191923;--line:#E9EAF0}
-body.Rom{--a:#DB2777;--b:#C98B7A;--tint:#FFF3F8}
-body.Fri{--a:#2563EB;--b:#8B5CF6;--tint:#F1F6FF}
-body.Bff{--a:#7C3AED;--b:#0891B2;--tint:#F8F4FF}
-body.Cas{--a:#80622A;--b:#4F7FB5;--tint:#FAFAFC}
-*{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:hidden}
-main{max-width:1040px;margin:auto;padding:24px 18px 48px;position:relative;z-index:1}
-h1,h2,b,#text{font-family:Fraunces,Georgia,serif}h1{font-size:clamp(2.2rem,8vw,4.2rem);line-height:1.08;margin:.3em 0}
-.kicker{color:var(--a);font-weight:700}
-.hero{display:grid;gap:24px;align-items:center;padding:24px 0}
-@media(min-width:760px){.hero{grid-template-columns:1.2fr 1fr}}
-.art{position:relative;width:min(300px,80vw);aspect-ratio:1;margin:auto;display:grid;place-items:center}
-.art b{font-size:4.6rem;background:linear-gradient(135deg,#8B5CF6,#F472B6,#D4AF70);-webkit-background-clip:text;background-clip:text;color:transparent}
-.art i{position:absolute;inset:0;border:1px solid var(--line);border-radius:50%;animation:spin 14s linear infinite}
-.art i:after{content:"";position:absolute;top:8%;left:16%;width:16px;height:16px;border-radius:50%;background:#D4AF70;box-shadow:0 0 18px #D4AF70}
-.art i:nth-child(2){inset:12%;animation-duration:10s;animation-direction:reverse}.art i:nth-child(2):after{background:#F472B6}
-.art i:nth-child(3){inset:24%;animation-duration:8s}.art i:nth-child(3):after{background:#60A5FA}
-.card{position:relative;overflow:hidden;max-width:640px;margin:28px auto;padding:24px;border-radius:24px;border:1px solid transparent;background:linear-gradient(145deg,#fff,var(--tint)) padding-box,linear-gradient(135deg,var(--a),var(--line),var(--b)) border-box;box-shadow:0 18px 50px #1919231a,inset 0 1px 0 #fff;animation:rise .8s both}
-.card:after{content:"";position:absolute;top:0;bottom:0;width:35%;left:-60%;transform:skewX(-20deg);background:linear-gradient(90deg,#0000,#ffffffb0,#0000);animation:shine 6s infinite;pointer-events:none}
-fieldset{border:0;padding:0;margin:0 0 16px}legend,label{font-weight:700;margin-bottom:6px}
-.chips,.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}.chips{justify-content:flex-start}
-.chips button{font:600 14px Manrope,sans-serif;padding:11px 16px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:.25s}
-.chips button[aria-pressed=true]{border-color:var(--a);background:var(--tint);box-shadow:0 0 0 2px var(--a)}
-select,input{width:100%;padding:13px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--ink);font:inherit;margin-bottom:12px}
-blockquote{margin:0 0 16px;padding:16px;border-radius:14px;background:var(--tint)}
-.btn{display:inline-block;position:relative;border:0;border-radius:99px;padding:13px 22px;font:700 15px Manrope,sans-serif;text-align:center;text-decoration:none;cursor:pointer;color:#fff;background:linear-gradient(180deg,#ffffff40,#fff0 50%),linear-gradient(100deg,var(--a),#be3d86);box-shadow:0 8px 20px #1919232b;transition:transform .2s}
-.btn:hover{transform:translateY(-2px)}.btn:focus-visible,.chips button:focus-visible{outline:3px solid var(--a);outline-offset:3px}
-.alt{color:var(--ink);background:linear-gradient(#fff,var(--tint));border:1px solid var(--line)}.wide{width:100%}
-.count{text-align:center;margin:20px auto;max-width:640px}
-.timer{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
-.timer div{padding:12px 2px;border-radius:16px;border:1px solid var(--line);background:linear-gradient(180deg,#fff 48%,var(--tint));box-shadow:0 8px 20px #19192312}
-.timer b{display:block;font-size:clamp(1.5rem,7vw,2.4rem);color:var(--a)}.timer small{font-size:11px}
-.Rom .timer div:before{content:"♥";color:var(--b)}.Fri .timer div{border-bottom:4px solid var(--a)}.Bff .timer div{box-shadow:0 6px 24px #f472b650}.Cas .timer div{border-color:#D4AF70}
-.tick{animation:rise .4s}
-.banner{padding:24px;border-radius:20px;background:var(--tint);border:2px solid #D4AF70}
-#wish{text-align:center;padding-top:40px}#greet{font-weight:700;color:var(--a)}
-#text{font-size:clamp(1.3rem,5vw,1.8rem);line-height:1.55}#text span{opacity:0;animation:rise .6s forwards}
-.cta{margin:36px 0}footer{border-top:1px solid var(--line);padding-top:24px}
-#fx{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-#fx span{position:absolute;bottom:-30px;color:var(--a);opacity:0;animation:float linear infinite}
-#fx .burst{bottom:auto;animation:burst 1.8s ease-out forwards}
-#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 18px;border-radius:99px;opacity:0;pointer-events:none;transition:.3s;z-index:3}#toast.on{opacity:1}
-@keyframes spin{to{transform:rotate(360deg)}}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@keyframes shine{60%,100%{left:140%}}@keyframes float{15%,80%{opacity:.55}to{transform:translateY(-105vh) rotate(180deg);opacity:0}}
-@keyframes burst{from{opacity:1;transform:none}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(360deg)}}
-@media(prefers-reduced-motion:reduce){*,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#text span{opacity:1}#fx{display:none}}
-#from{background:linear-gradient(#fff,var(--tint));box-shadow:inset 0 1px 3px #1919230f;transition:border-color .25s,box-shadow .25s}
-#from:focus{outline:0;border-color:var(--a);box-shadow:0 0 0 4px #8B5CF633}
-#head,#fromline,#sign{overflow-wrap:anywhere}#sign{white-space:pre-line;text-align:right;font-weight:700;color:var(--a)}
-</style></head><body>
-<div id="fx" aria-hidden="true"></div>
-<main id="home">
-<section class="hero"><div><p class="kicker">New Year 2027 • Make it special</p><h1>Make a Wish.<br>Share the Feeling.</h1>
-<p>Create a beautiful New Year wish for someone special and share it with a magical link.</p><a class="btn" href="#maker">Start your wish</a></div>
-<div class="art" role="img" aria-label="2027 inside orbiting lights"><i></i><i></i><i></i><b>2027</b></div></section>
-<section class="count"></section>
-<section id="maker" class="card">
+:root{--night:#170a16;--wine:#3b1029;--rose:#d9607c;--gold:#efc58a;--ivory:#f8ede6;--mute:#cdb5bd;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--night);color:var(--ivory);font:400 16px/1.7 Manrope,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08}
+h1{font-size:clamp(2.8rem,7.5vw,5.6rem);max-width:12ch}
+h2{font-size:clamp(2.1rem,4.5vw,3.4rem);margin-bottom:18px}
+h3{font-size:1.9rem}
+p{max-width:58ch}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.wrap{width:min(1140px,100% - 40px);margin:auto}
+section{padding:96px 0;scroll-margin-top:64px}
+nav{position:fixed;inset:0 0 auto;z-index:9;background:#170a16d9;backdrop-filter:blur(12px);border-bottom:1px solid #efc58a22}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:66px;gap:8px}
+.brand{font:600 1.45rem var(--serif);letter-spacing:.06em;text-decoration:none}
+.links{display:flex;gap:26px;font-size:.9rem}
+.links a{text-decoration:none;color:var(--mute);padding:8px 0}
+.links a:hover{color:var(--gold)}
+.btn{display:inline-block;border:0;border-radius:40px;padding:15px 30px;font:600 .88rem Manrope,sans-serif;letter-spacing:.08em;text-decoration:none;cursor:pointer;color:var(--night);background:linear-gradient(110deg,var(--gold),#f6a9a0);transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 32px #d9607c66}
+.btn.ghost{background:none;color:var(--ivory);border:1px solid #efc58a77}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:120px 0 190px;background:radial-gradient(circle at 78% 30%,#8a2d4e88,transparent 45%),linear-gradient(#170a16,var(--wine) 75%,#7c3148)}
+.hero canvas,.ridge{position:absolute;left:0;width:100%;pointer-events:none}
+.hero canvas{top:0;height:100%}
+.ridge{bottom:-1px;height:170px}
+.hero .wrap{position:relative}
+.hero p{margin:24px 0 34px;color:var(--mute);font-size:1.08rem}
+.journeys{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.journey{min-height:400px;border-radius:180px 180px 14px 14px;padding:30px 26px;display:flex;flex-direction:column;justify-content:flex-end;text-decoration:none;position:relative;overflow:hidden;transition:transform .35s}
+.journey:hover{transform:translateY(-8px)}
+.journey svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .7s}
+.journey:hover svg{transform:scale(1.07)}
+.journey span,.journey h3{position:relative}
+.journey span{color:var(--mute)}
+.journey b{position:relative;color:var(--gold);font-size:.9rem;margin-top:14px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s;margin-top:36px}
+.steps li{counter-increment:s;border-top:1px solid #efc58a55;padding-top:18px}
+.steps li::before{content:counter(s);font:italic 500 2.6rem var(--serif);color:var(--gold)}
+.steps p{color:var(--mute)}
+.promo{text-align:center;background:radial-gradient(ellipse at 50% 100%,#d9607c66,transparent 65%),var(--wine)}
+.promo p{margin:0 auto 30px}
+.creator{display:flex;gap:44px;align-items:center}
+.photo{width:210px;height:260px;flex:none;border-radius:110px 110px 12px 12px;background:var(--wine);display:grid;place-items:center;font:600 3rem var(--serif);overflow:hidden;position:relative;border:1px solid #efc58a66}
+.photo img{position:absolute;width:100%;height:100%;object-fit:cover}
+footer{border-top:1px solid #efc58a22;padding:34px 0;color:var(--mute);font-size:.9rem}
+.view{display:none;min-height:100svh;padding-top:120px;animation:in .6s}
+.view.on{display:block}
+@keyframes in{from{opacity:0}}
+form{max-width:560px;display:grid;gap:20px}
+fieldset{border:0;display:flex;flex-wrap:wrap;gap:10px}
+legend,label{font-weight:600;font-size:.9rem}
+legend{margin-bottom:10px}
+fieldset label{cursor:pointer}
+fieldset input{position:absolute;opacity:0}
+fieldset span{display:block;border:1px solid #efc58a55;border-radius:30px;padding:10px 18px}
+fieldset input:checked+span{background:var(--gold);color:var(--night)}
+fieldset input:focus-visible+span{outline:2px solid var(--ivory)}
+input[type=text],textarea{display:block;width:100%;margin-top:6px;padding:13px 15px;border-radius:10px;border:1px solid #efc58a44;background:#ffffff0d;color:var(--ivory);font:inherit}
+.letter{text-align:center;max-width:680px;margin:auto;padding:70px 26px;border:1px solid #efc58a55;border-radius:240px 240px 16px 16px;background:linear-gradient(var(--wine),#24101f)}
+.letter p{margin:22px auto;white-space:pre-wrap;overflow-wrap:anywhere;font:500 1.5rem/1.6 var(--serif)}
+#result{margin-top:26px;max-width:560px;display:grid;gap:12px}
+[hidden]{display:none!important}
+@media(max-width:760px){.journeys,.steps{grid-template-columns:1fr}.creator{flex-direction:column;align-items:flex-start}section{padding:70px 0}.links{width:100%;justify-content:space-between;gap:8px}section{scroll-margin-top:100px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.flow{max-width:620px;padding-top:20px}
+#form{display:block}
+.step,#result{display:grid;gap:18px}
+#result{margin:0}
+#bar{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:30px;font-size:.8rem;color:var(--mute)}
+#bar li{border-top:3px solid #efc58a33;padding-top:8px}
+#bar .done,#bar [aria-current]{border-color:var(--gold);color:var(--ivory)}
+select{display:block;width:100%;margin-top:6px;padding:13px;border-radius:10px;border:1px solid #efc58a44;background:var(--wine);color:var(--ivory);font:inherit}
+.step fieldset{display:grid;gap:12px}
+.step fieldset span{display:grid;grid-template-columns:96px 1fr;column-gap:16px;align-content:center;align-items:center;padding:10px;border-radius:18px}
+.step fieldset svg{grid-row:span 2;width:96px;height:112px;border-radius:50px 50px 8px 8px}
+.step fieldset b{font:600 1.5rem var(--serif);align-self:end}
+.step fieldset span{grid-template-rows:1fr 1fr}
+.step fieldset b+*{align-self:start}
+#library{display:grid;gap:10px}
+#err{color:#ffb4bf;min-height:1.7em;margin-top:8px}
+#actions{position:sticky;bottom:0;display:flex;gap:12px;padding:12px 0 calc(12px + env(safe-area-inset-bottom));background:var(--night)}
+#actions .btn{min-height:52px}
+#next{flex:1}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.filters{display:grid;gap:12px}
+.filters [role=group]{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+[data-lang],summary{cursor:pointer}
+[data-lang]{min-height:48px;border-radius:30px;border:1px solid #efc58a55;background:none;color:var(--ivory);font:600 .9rem Manrope,sans-serif}
+[data-lang][aria-pressed=true]{background:var(--gold);color:var(--night)}
+#library{display:grid;gap:12px}
+.msg{border:1px solid #efc58a44;border-radius:16px;padding:18px;display:grid;gap:8px}
+.msg.on{border:2px solid var(--gold);background:#efc58a14}
+.msg h4{font:600 1.5rem var(--serif)}
+.msg p{white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px}
+summary{padding:8px 0;color:var(--gold)}
+.letter .body{font-size:1.25rem;text-align:left}
+.letter .art svg{width:110px;height:140px;border-radius:60px 60px 10px 10px;margin-bottom:14px}
+.letter [data-f=title]{color:var(--gold)}
+.letter h2,.letter h3{overflow-wrap:anywhere}
+#peek{width:100%}
+#panel{display:none}
+#panel.open{display:block;position:fixed;inset:0;z-index:10;overflow-y:auto;overscroll-behavior:contain;background:var(--night);padding:0 14px 30px}
+#shut{position:sticky;top:12px;display:block;margin:12px 0 12px auto;z-index:2}
+#panel .letter{border-radius:80px 80px 16px 16px;padding:40px 22px}
+@media(min-width:960px){
+.studio{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:48px;align-items:start}
+#panel,#panel.open{display:block;position:sticky;inset:auto;top:90px;max-height:calc(100vh - 110px);overflow-y:auto;background:none;padding:0;z-index:1;margin-top:20px}
+#panel.open{top:90px}
+#shut,#peek{display:none}
+}
+#trip{position:fixed;inset:0;z-index:20;background:#0d1530}
+#trip canvas{width:100%;height:100%;display:block}
+.hud{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:12px;pointer-events:none}
+.hud button,#veil,#paper{pointer-events:auto}
+.hud .btn{padding:11px 18px}
+.hud .ghost{background:#170a16bb}
+.row{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
+#talk{margin:0 auto 10px;text-align:center;background:#170a16cc;border-radius:18px;padding:10px 20px;width:min(560px,100%)}
+#talk h3{color:var(--gold);font-size:1.3rem}
+#talk p{margin:auto}
+#veil{position:absolute;inset:0;background:#170a16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:24px;text-align:center}
+#paper{position:absolute;inset:70px 0 0;overflow-y:auto;padding:14px;text-align:center}
+#paper .letter{border-radius:60px 60px 14px 14px;padding:36px 20px;margin-top:14px;transform-origin:top;animation:unfold 1.4s ease}
+@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-85deg)}}
+#fade{position:absolute;inset:0;background:#0d1530;opacity:0;pointer-events:none;transition:opacity .5s}
+#fade.on{opacity:1}
+#trip::after{content:'';position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 42%,transparent 55%,#05030a77)}
+.hud,#veil,#paper{z-index:1}#fade{z-index:2}.hud{z-index:3}#paper{z-index:4}#veil{z-index:5}
+.disc{opacity:.8;max-width:60ch;line-height:1.4}
+#talk .disc{display:block;margin:6px auto 0;font-size:.7rem}
+.share{display:flex;flex-wrap:wrap;gap:10px}
+.btn.ig{background:linear-gradient(45deg,#c13584,#833ab4);color:#fff}
+.handle{color:var(--gold);margin:12px 0}
+#follow{position:fixed;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:min(400px,100% - 24px);z-index:15;display:flex;gap:14px;align-items:center;padding:16px;border-radius:18px;background:#2a1024;border:1px solid #efc58a88;box-shadow:0 18px 50px #000a;animation:in .5s}
+#follow .photo{width:72px;height:92px;font-size:1.4rem}
+#follow p{font-size:.85rem;margin:4px 0 10px}
+#follow .btn{padding:10px 18px}
+#fClose{position:absolute;top:4px;right:6px;width:40px;height:40px;background:none;border:0;color:var(--ivory);font-size:1.6rem;cursor:pointer}
+#follow b{display:block;padding-right:30px}
+#welcome p{font-size:1.2rem}
+
+/* ---------- light love theme (the 3D journey keeps its own dark look) ---------- */
+nav,main,footer,#follow{--night:#fff;--wine:#fff0f4;--rose:#d6336c;--gold:#c2255c;--ivory:#3d1526;--mute:#7d5566;color:var(--ivory)}
+body{background:#fff;color:#3d1526}
+body::before{content:'';position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(circle at 8% 18%,#ffc2d4aa,transparent 34%),radial-gradient(circle at 95% 38%,#ffd9c2aa,transparent 36%),
+ radial-gradient(circle at 20% 82%,#e9d2ffaa,transparent 38%),radial-gradient(circle at 85% 92%,#ffc2d499,transparent 34%),#fff}
+nav{background:#ffffffb8;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid #f4c6d4;box-shadow:0 6px 24px #d6336c12}
+.brand{color:#a61e4d}
+.hero{background:radial-gradient(circle at 78% 28%,#ffc2d4,transparent 46%),linear-gradient(#fff 30%,#fff0f4)}
+.ridge path:first-child{fill:#fbd0dd}.ridge path:last-child{fill:#fff}
+h1{color:#7a1038}
+nav .btn,main .btn,#follow .btn{background:linear-gradient(115deg,#e64980,#c2255c 55%,#9c36b5);color:#fff;box-shadow:0 10px 26px #d6336c40}
+main .btn.ghost{background:#ffffffaa;color:#a61e4d;border:1px solid #e8a0b8;box-shadow:none}
+main .btn.ig,#follow .btn.ig{background:linear-gradient(45deg,#c13584,#833ab4);color:#fff}
+.journey,.journey h3,.journey b{color:#fff}.journey span{color:#ffe3ec}
+.journey{box-shadow:0 22px 44px #9c2a5433}
+.promo{background:linear-gradient(135deg,#ffe3ec,#fff0f6 50%,#f3e5ff)}
+.photo{background:#fff0f4;border-color:#f4c6d4;color:#a61e4d}
+footer{border-top:1px solid #f4c6d4}
+/* glass cards */
+#form,.steps li,.letter,#follow{background:linear-gradient(145deg,#ffffffd9,#ffffff80);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);border:1px solid #fff;box-shadow:0 24px 60px #c2255c26,inset 0 0 0 1px #f8cbd9}
+#trip .letter{background:linear-gradient(#3b1029,#24101f);box-shadow:none;border:1px solid #efc58a55}
+.steps li{border-radius:24px;padding:22px}
+.flow{width:100%;margin:auto;text-align:left}
+.flow>h2{text-align:center;color:#7a1038}
+.flow>h2::after{content:'♥';display:block;font-size:1.4rem;color:#e64980}
+#bar li{border-top-color:#f6cdda}#bar .done,#bar [aria-current]{border-color:#d6336c}
+#form{border-radius:32px;padding:28px 22px 10px}
+.step h3{text-align:center;color:#a61e4d}
+main input[type=text],main textarea,main select{background:#ffffffe6;color:#3d1526;border:1px solid #f1bccd;border-radius:16px;min-height:52px;box-shadow:inset 0 2px 6px #c2255c0d}
+main input:focus,main textarea:focus,main select:focus{outline:3px solid #f783ac66;border-color:#d6336c}
+.step fieldset span,.msg{background:#ffffffb3;border:1px solid #f1bccd;border-radius:20px}
+.step fieldset input:checked+span{background:linear-gradient(115deg,#ffdeeb,#f3d9fa);color:#3d1526;border:2px solid #d6336c}
+[data-lang]{border-color:#f1bccd;color:#a61e4d;background:#fff}
+[data-lang][aria-pressed=true]{background:linear-gradient(115deg,#e64980,#c2255c);color:#fff}
+.msg.on{border:2px solid #d6336c;background:#ffdeeb99}
+#err{color:#c92a2a}
+#actions{background:#fffffff5;margin:14px -12px 0;padding:12px;border-radius:24px;box-shadow:0 -6px 22px #c2255c1a}
+#actions #back{background:#fff}
+main .letter h2{color:#a61e4d}
+#panel.open{background:#fff5f8}
+#follow{color:#3d1526}#fClose{color:#3d1526}
+@media(min-width:960px){#panel,#panel.open{background:none}}
+#talk{background:#ffffffe8;color:#3d1526;border:2px solid #fff;border-radius:24px;box-shadow:0 12px 34px #0006;backdrop-filter:blur(14px);padding:14px 18px}
+#talk h3{color:#a61e4d;font-size:1.6rem}#talk p{font-size:1.12rem;line-height:1.5;font-weight:600;margin:6px auto}
+#step{display:block;color:#c2255c;font-weight:700;letter-spacing:.08em}#hint{display:block;background:#ffe3ec;border-radius:20px;padding:4px 10px;font-weight:600}
+#on{width:min(560px,100%);min-height:56px;font-size:1rem;background:linear-gradient(115deg,#e64980,#9c36b5);color:#fff}
+#trip{color:#f8ede6}
+#talk{background:#14070fd4;color:#fff;border:0;border-top:2px solid #efc58a;border-radius:10px}
+#talk h3{color:#efc58a}
+.hud select{pointer-events:auto;max-width:28vw;background:#170a16cc;color:#fff;border:1px solid #efc58a77;border-radius:20px;padding:8px}
+#talk #hint{color:#3d1526}
+#talk{padding:8px 12px;margin-bottom:6px}
+#talk h3{font-size:1.15rem}
+#talk p{font-size:.92rem;line-height:1.35;margin:2px auto}
+#talk #step{font-size:.7rem}
+#talk #hint{display:block;font-size:.72rem;padding:3px 10px;margin:2px auto}
+#talk .disc{font-size:.6rem;line-height:1.3;margin-top:2px}
+#foot .btn{padding:10px 22px}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap">
+<a class="brand" href="#home">LOVE FEEL ❤️</a>
+<div class="links"><a href="#journeys">Journeys</a><a href="#how">How it works</a><a href="#creator">Creator</a><a href="#create">Create</a></div>
+</div></nav>
+
+<main>
+<div id="home" class="view on" style="padding:0">
+<header class="hero">
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="wrap">
+<h1>Some Feelings Deserve More Than Just a Message.</h1>
+<p>Turn your New Year wish into a personal journey for someone you love. Choose a setting, write from your heart, and share it with a link.</p>
+<a class="btn" href="#create">CREATE YOUR WISH</a>
+</div>
+<svg class="ridge" viewBox="0 0 1200 170" preserveAspectRatio="none" aria-hidden="true"><path fill="#4a1a35" d="M0 120L180 40l130 70L500 20l200 110 170-90 150 75 180-60v115H0z"/><path fill="#170a16" d="M0 170v-40l220-45 190 60 230-55 250 65 180-45 130 30v30z"/></svg>
+</header>
+
+<section id="journeys"><div class="wrap">
+<h2>Choose where your story goes</h2>
+<p>Three settings, each with its own feeling.</p>
+<div class="journeys">
+<a class="journey" href="#create/manali"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#263a63" d="M0 0h300v400H0z"/><circle cx="205" cy="95" r="30" fill="#f8ede6"/><path fill="#8ea6c9" d="M0 270L95 130l70 100 50-60 85 100v130H0z"/><path fill="#17182f" d="M0 280q150-50 300 10v110H0z"/></svg><h3>Manali</h3><span>A Romantic Winter Journey</span><b>Create a Manali wish</b></a>
+<a class="journey" href="#create/shimla"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#7b3157" d="M0 0h300v400H0z"/><circle cx="90" cy="110" r="42" fill="#f6a98a"/><path fill="#4a1c43" d="M0 240q80-90 160-20t140-40v220H0z"/><path fill="#1d0c22" d="M20 300l30-80 30 80zM70 310l35-105 35 105zM200 295l30-90 30 90zM0 290q150 30 300-10v120H0z"/></svg><h3>Shimla</h3><span>Our Winter Adventure</span><b>Create a Shimla wish</b></a>
+<a class="journey" href="#create/faith"><svg viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path fill="#8a3f2c" d="M0 0h300v400H0z"/><circle cx="150" cy="150" r="85" fill="#efc58a" opacity=".45"/><path fill="#321018" d="M80 290v-70h25l45-110 45 110h25v70zM0 290h300v110H0z"/><g fill="#ffd58f"><circle cx="50" cy="305" r="5"/><circle cx="150" cy="315" r="5"/><circle cx="250" cy="305" r="5"/></g></svg><h3>Spiritual Togetherness</h3><span>A Journey of Faith</span><b>Create a faith wish</b></a>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
+<h2>How it works</h2>
+<ol class="steps">
+<li><h3>Create</h3><p>Pick the journey that feels like the two of you.</p></li>
+<li><h3>Personalize</h3><p>Add both names and the words you want them to read.</p></li>
+<li><h3>Share</h3><p>Copy your private-to-share link and send it to your person.</p></li>
+</ol>
+</div></section>
+
+<section class="promo"><div class="wrap">
+<h2>Begin the year by saying it properly</h2>
+<p>“Happy New Year” reaches everyone. A few honest lines, made for one person, stay with them.</p>
+<a class="btn" href="#create">CREATE YOUR WISH</a>
+</div></section>
+
+<section id="creator"><div class="wrap creator">
+<div class="photo">AL<img src="https://i.ibb.co/rGNmRbV5/anubhav.jpg" alt="Creator of Anubhav Labs" onerror="this.remove()"></div>
+<div><h2>Anubhav Labs</h2>
+<p>The creator of LOVE FEEL. This project brings together words, scenery and small shared moments, so that a New Year wish feels made for one person.</p>
+<p class="handle">Instagram: @anubhavlabs.in</p>
+<a class="btn ig" href="https://www.instagram.com/anubhavlabs.in/" target="_blank" rel="noopener">Follow on Instagram</a></div>
+</div></section>
+</div>
+
+<div id="create" class="view"><section class="wrap studio"><div class="flow">
 <h2>Create your wish</h2>
-<label for="from">Your Name</label><input id="from" type="text" maxlength="30" autocomplete="given-name" placeholder="Enter your name (e.g. Anubhav)">
-<fieldset><legend>Who is it for?</legend><div id="genders" class="chips"></div></fieldset>
-<fieldset><legend>What kind of wish?</legend><div id="cats" class="chips"></div></fieldset>
-<label for="msg">Choose a message</label><select id="msg"></select>
-<blockquote id="preview" aria-live="polite"></blockquote>
-<button class="btn wide" id="gen">Generate Wish Link</button>
-<div id="result" hidden><input id="url" readonly aria-label="Your wish link"><div class="row">
-<button class="btn alt" data-do="copy">Copy Link</button><button class="btn alt" data-do="wa">WhatsApp Share</button>
-<button class="btn alt" data-do="share">Share</button><a class="btn alt" id="open">Open Wish</a></div></div>
-</section></main>
-<main id="wish" hidden>
-<p id="greet"></p><h1 id="head"></h1><p id="fromline" hidden></p>
-<article class="card"><p id="text"></p><p id="sign" hidden></p></article>
-<section class="count"></section>
-<section class="cta"><a class="btn wide create">✨ Create Your Own Wish Link</a><p>Want to send someone a special New Year wish too?</p></section>
-<footer><h2>Spread the Happiness</h2><p>Create your own wish and share it with someone special.</p>
-<div class="row"><a class="btn create">Create Your Own Wish Link</a><button class="btn alt" data-do="wa">WhatsApp Share</button><button class="btn alt" data-do="copy">Copy Link</button></div></footer>
-</main>
-<div id="toast" role="status"></div>
-<script>
-const MESSAGES={
-Rom:["Every year with you feels like a gift. May 2027 give us more slow mornings, long talks and reasons to smile. Happy New Year, love.",
-"If I get one wish at midnight, it is to keep choosing you, every single day of 2027.",
-"You make ordinary days feel like celebrations. Here’s to a whole new year of them together.",
-"Wherever 2027 takes us, I want my hand in yours. Happy New Year.",
-"Thank you for being my calm and my spark. May this year be as kind to you as you are to me.",
-"New calendar, same heart, and it still belongs to you. Happy New Year.",
-"I don’t need fireworks when I have your smile. Still, I hope 2027 brings you both.",
-"Here’s to the memories we haven’t made yet. I can’t wait to live them with you.",
-"May your dreams come closer this year, and may I be there cheering when they arrive.",
-"You were my favourite part of last year. Please be my favourite part of this one too."],
-Cas:["Happy New Year! Wishing you good health, steady progress and plenty of happy moments in 2027.",
-"May 2027 open good doors for you and give you the confidence to walk through them.",
-"Here’s to a fresh start, a lighter heart and a year that treats you well.",
-"Wishing you peace at home, success at work and joy in the little things.",
-"May your plans go smoothly and your surprises be pleasant ones. Happy New Year!",
-"A new year, 365 new chances. Hope you make the most of every one.",
-"Sending warm wishes for a bright and prosperous 2027 to you and your family.",
-"May this year bring you more reasons to laugh and fewer reasons to worry.",
-"Wishing you the courage to begin and the patience to finish. Happy 2027!",
-"Hope your new year starts with a smile and keeps finding reasons for more."],
-Fri:["Happy New Year, friend! More plans that actually happen in 2027, please.",
-"Another year of bad jokes and great memories. I’m ready if you are!",
-"May your 2027 be full of wins, road trips and snacks you don’t have to share.",
-"New year, same gang, louder laughs. Let’s make it count!",
-"Here’s to chasing goals by day and laughing about nothing by night.",
-"I wish you success so big that the party is on you. Happy New Year!",
-"Thanks for showing up, every time. Hope 2027 shows up for you too.",
-"Resolution one: meet more. Resolution two: no cancelling resolution one.",
-"May your battery stay full and your weekends stay fun all year.",
-"You make life more interesting. Keep doing that in 2027. Cheers!"],
-Bff:["You know my worst stories and still stayed. Happy New Year, bestie!",
-"2027 doesn’t know what’s coming: the two of us, completely unprepared and having fun.",
-"Thank you for being my safe place and my loudest cheerleader. I hope this year loves you back.",
-"Best friends don’t need resolutions. We just need more time together.",
-"Through every mood, message and midnight call, I’m glad it’s you. Happy New Year.",
-"May you get everything you’ve been quietly hoping for. You deserve it.",
-"Another year of understanding each other with one look. My favourite talent.",
-"If 2027 gets heavy, call me. If it gets amazing, call me first.",
-"You’re the chosen family I’m grateful for. Here’s to us.",
-"Growing up is easier with you beside me. Let’s do one more year brilliantly."]};
-const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
-const G={M:["Male","For a wonderful man"],F:["Female","For a wonderful woman"],A:["Anyone","For someone wonderful"]};
-const T={Rom:["Romantic","Someone Special Has a Wish for You ❤️",["♥","♡"]],
-Fri:["Friends","Your Friend Has Something to Say! 🎉",["■","●","▲"]],
-Bff:["Best Friends","Your Bestie Sent You a Little Something 💖",["★","✦","•"]],
-Cas:["Casual","A New Year Wish Just for You ✨",["✦","·"]]};
-const TARGET=Date.parse("2027-01-01T00:00:00+05:30");
-const COLORS=["#F472B6","#8B5CF6","#60A5FA","#D4AF70"];
-const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
-const state={g:"A",t:"Cas",m:1,from:""};
-const clean=s=>Array.from(String(s||"").replace(/[\u0000-\u001F\u007F-\u009F\u202A-\u202E\u2066-\u2069]/g," ").replace(/\s+/g," ").trim()).slice(0,30).join("").trim();
-const NAMED={Rom:n=>`A Heartfelt New Year Wish from ${n} ❤️`,Fri:n=>`Your Friend ${n} Has a Wish for You! 🎉`,Bff:n=>`Your Bestie ${n} Sent You Something 💖`,Cas:n=>`A New Year Wish from ${n} ✨`};
-const SIGN={Rom:["With Love","❤️"],Fri:["Your Friend","🥂"],Bff:["From Your Bestie","🫶"],Cas:["Best Wishes","✨"]};
-const base=location.href.split(/[?#]/)[0];
-const link=()=>{const p=new URLSearchParams({g:state.g,t:state.t,m:state.m}),n=clean(state.from);if(n)p.set("from",n);return base+"?"+p};
-const parse=q=>{const p=new URLSearchParams(q),g=p.get("g"),t=p.get("t"),m=Number(p.get("m"));
-return Object.hasOwn(G,g)&&Object.hasOwn(T,t)&&Number.isInteger(m)&&m>=1&&m<=10?{g,t,m,from:clean(p.get("from"))}:null};
-const left=now=>{let s=Math.max(0,Math.ceil((TARGET-now)/1000));return [s/86400|0,(s/3600|0)%24,(s/60|0)%60,s%60]};
-
-function particle(ch,cls){const e=document.createElement("span");e.textContent=ch;e.className=cls||"";$("#fx").append(e);return e}
-function ambient(t){$("#fx").innerHTML="";if(calm)return;const c=T[t][2];
-for(let i=0;i<18;i++){const e=particle(c[i%c.length]);e.style.cssText=`left:${Math.random()*100}%;font-size:${10+Math.random()*16}px;animation-duration:${9+Math.random()*9}s;animation-delay:${-Math.random()*12}s;color:${t==="Rom"?"#F472B6":COLORS[i%4]}`}}
-function burst(x=50,y=35){if(calm)return;for(let i=0;i<36;i++){const e=particle(i%3?"●":"✦","burst"),a=i/36*6.28,r=80+Math.random()*120;
-e.style.cssText=`left:${x}%;top:${y}%;color:${COLORS[i%4]};--x:${Math.cos(a)*r}px;--y:${Math.sin(a)*r}px`;setTimeout(()=>e.remove(),2000)}}
-const party=()=>[[25,30],[75,25],[50,50]].forEach((p,i)=>setTimeout(()=>burst(...p),i*500));
-
-let done=false,last=[];
-function tick(){const now=Date.now();
-if(now>=TARGET){const day=Math.floor((now-TARGET)/864e5)+1;
-$$(".count").forEach(c=>c.innerHTML=`<div class="banner"><h2>HAPPY NEW YEAR 2027! 🎆</h2><p>${day>365?"Hope 2027 was kind to you.":"Day "+day+" of your new year. Make it a good one."}</p></div>`);
-if(!done){done=true;party()}clearInterval(timer);return}
-const v=left(now);
-$$(".count").forEach(c=>{if(!c.firstChild)c.innerHTML="<p>Countdown to 2027 (IST)</p><div class='timer'>"+["Days","Hours","Minutes","Seconds"].map(n=>`<div><b></b><small>${n}</small></div>`).join("")+"</div>";
-c.querySelectorAll("b").forEach((b,i)=>{const s=String(v[i]).padStart(2,"0");if(b.textContent!==s){b.textContent=s;b.classList.remove("tick");void b.offsetWidth;b.classList.add("tick")}})})}
-
-function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");setTimeout(()=>t.classList.remove("on"),2200)}
-async function copy(){try{await navigator.clipboard.writeText(link());toast("Link copied")}catch{const i=document.createElement("textarea");i.value=link();document.body.append(i);i.select();const ok=document.execCommand("copy");i.remove();toast(ok?"Link copied":"Press and hold the address bar to copy")}}
-const text=()=>MESSAGES[state.t][state.m-1];
-const actions={copy,
-wa:()=>window.open("https://wa.me/?text="+encodeURIComponent(text()+(clean(state.from)?"\n— "+clean(state.from):"")+"\n\nOpen your wish: "+link()),"_blank","noopener"),
-share:()=>navigator.share?navigator.share({title:"New Year 2027 wish",text:text(),url:link()}).catch(()=>{}):copy()};
-
-function chips(id,data,key){const box=$(id);Object.entries(data).forEach(([k,v])=>{const b=document.createElement("button");b.type="button";b.textContent=`${v[0]} (${k})`;b.dataset.k=k;
-b.onclick=()=>{state[key]=k;if(key==="t")state.m=1;render();if(key==="t")ambient(k)};box.append(b)})}
-function render(){document.body.className=state.t;
-$$("#genders button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===state.g));
-$$("#cats button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===state.t));
-$("#msg").innerHTML=MESSAGES[state.t].map((m,i)=>`<option value="${i+1}">${i+1}. ${m.slice(0,34)}…</option>`).join("");
-$("#msg").value=state.m;$("#preview").textContent=text();$("#result").hidden=true}
-
-function init(){
-$$("[data-do]").forEach(b=>b.onclick=()=>actions[b.dataset.do]());
-$$(".create").forEach(a=>a.href=base);
-const found=parse(location.search);
-if(found){Object.assign(state,found);document.body.className=state.t;$("#home").hidden=true;$("#wish").hidden=false;
-$("#greet").textContent=G[state.g][1];const n=state.from;$("#head").textContent=n?NAMED[state.t](n):T[state.t][1];
-if(n){$("#fromline").textContent=`Happy New Year! A beautiful wish from ${n} 💌`;$("#sign").textContent=`${SIGN[state.t][0]},\n${n} ${SIGN[state.t][1]}`;$("#fromline").hidden=$("#sign").hidden=false}
-$("#text").innerHTML=text().split(" ").map((w,i)=>`<span style="animation-delay:${.6+i*.12}s;display:inline-block">${w}</span>`).join(" ");
-ambient(state.t);if(state.t==="Fri"||state.t==="Cas")party()}
-else{chips("#genders",G,"g");chips("#cats",T,"t");render();ambient(state.t);
-$("#from").oninput=e=>{state.from=e.target.value;$("#result").hidden=true};
-$("#msg").onchange=e=>{state.m=+e.target.value;render()};
-$("#gen").onclick=()=>{$("#url").value=$("#open").href=link();$("#result").hidden=false;burst(50,60)};
-if(location.search)toast("That wish link is incomplete. Make a new one below.")}
-tick()}
-const timer=setInterval(tick,1000);init();
-</script></body></html>
+<ol id="bar" aria-label="Progress"><li>Names</li><li>Journey</li><li>Message</li><li>Preview</li></ol>
+<form id="form" novalidate>
+<div class="step">
+<h3>Your names</h3>
+<label>Your name<input type="text" name="from" maxlength="40" autocomplete="given-name"></label>
+<label>Your partner’s name<input type="text" name="to" maxlength="40" autocomplete="off"></label>
+<label>New Year<select name="y"><option>2027</option><option>2028</option><option>2029</option></select></label>
+</div>
+<div class="step">
+<h3>Choose your experience</h3>
+<fieldset><legend class="sr">Experience</legend>
+<label><input type="radio" name="j" value="manali"><span><b>Manali</b>A Romantic Winter Journ
